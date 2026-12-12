@@ -774,6 +774,37 @@
           "license": "MIT",
           "repo": "https://samirin33.github.io/Samirin33VPM/vpm.json",
           "zipSHA256": "43e0fbf6448b98bb13d88b260ec1cf4434e5a61c4c2ede246ee14426b6fc73c9"
+        },
+        "0.10.1": {
+          "name": "com.github.samirin33.samivrcblocks-avatar",
+          "displayName": "SamiVRCBlocks-Avatar",
+          "version": "0.10.1",
+          "unity": "2022.3",
+          "description": "VRChat Avatar 3.0 build-time components (NDMF/Modular Avatar): sync bit savings, world fix, remap, and related avatar gimmick helpers.",
+          "author": {
+            "name": "samirin33",
+            "url": "https://github.com/samirin33"
+          },
+          "url": "https://github.com/samirin33/SamiVRCBlocks-Avatar/releases/download/0.10.1/com.github.samirin33.samivrcblocks-avatar-0.10.1.zip",
+          "documentationUrl": "https://github.com/samirin33/SamiVRCBlocks-Avatar/tree/main/Packages/com.github.samirin33.samivrcblocks-avatar/docs",
+          "changelogUrl": "https://github.com/samirin33/SamiVRCBlocks-Avatar/releases",
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.7.0",
+            "nadena.dev.ndmf": ">=1.14.7",
+            "nadena.dev.modular-avatar": ">=1.17.0"
+          },
+          "legacyFolders": {
+            "Assets\\samirin33\\SamirinVRCUtility Avatar": "",
+            "Assets\\samirin33\\SamirinVRCUtility Avatars": "",
+            "Assets\\samirin33\\SAMIBlocks Avatar": "",
+            "Assets\\samirin33\\SamiVRCBlocks-Avatar": ""
+          },
+          "legacyPackages": [
+            "com.github.samirin33.samirin-vrc-utility.avatars"
+          ],
+          "license": "MIT",
+          "repo": "https://samirin33.github.io/Samirin33VPM/vpm.json",
+          "zipSHA256": "728bb228ff4b0d94d9ff594166657e5508d3c14618eeeda5fe53636819552663"
         }
       }
     },
