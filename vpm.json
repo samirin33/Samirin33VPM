@@ -1272,6 +1272,36 @@
           "license": "MIT",
           "repo": "https://samirin33.github.io/Samirin33VPM/vpm.json",
           "zipSHA256": "cdc1403b48d9f5d202cb81004cb3151c08351b8942718e35e5d3f84ecc036a8d"
+        },
+        "0.9.3": {
+          "name": "com.github.samirin33.samivrcblocks-avatar-editor",
+          "displayName": "SamiVRCBlocks-AvatarEditor",
+          "version": "0.9.3",
+          "unity": "2022.3",
+          "description": "VRChat Avatar 3.0 editor tools: Animator shortcuts, clip batch ops, parameters, menu rich text, and related authoring helpers.",
+          "author": {
+            "name": "samirin33",
+            "url": "https://github.com/samirin33"
+          },
+          "url": "https://github.com/samirin33/SamiVRCBlocks-AvatarEditor/releases/download/0.9.3/com.github.samirin33.samivrcblocks-avatar-editor-0.9.3.zip",
+          "documentationUrl": "https://github.com/samirin33/SamiVRCBlocks-AvatarEditor/tree/main/Packages/com.github.samirin33.samivrcblocks-avatar-editor/docs",
+          "changelogUrl": "https://github.com/samirin33/SamiVRCBlocks-AvatarEditor/releases",
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.7.0",
+            "com.github.samirin33.samivrcblocks-avatar": ">=0.9.0"
+          },
+          "legacyFolders": {
+            "Assets\\samirin33\\SamirinVRCUtility Avatar Editor": "",
+            "Assets\\samirin33\\SamirinVRCUtility AvatarEditor": "",
+            "Assets\\samirin33\\SAMIBlocks Avatar Editor": "",
+            "Assets\\samirin33\\SamiVRCBlocks-AvatarEditor": ""
+          },
+          "legacyPackages": [
+            "com.github.samirin33.samirin-vrc-utility.avatar-editor"
+          ],
+          "license": "MIT",
+          "repo": "https://samirin33.github.io/Samirin33VPM/vpm.json",
+          "zipSHA256": "9a3571a68996a8b47f05cb2ce9b2e993a3d77150f63850b7ea90dd8b3ab3d083"
         }
       }
     }
